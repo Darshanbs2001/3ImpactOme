@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3Impactome</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./css/resposive.css">
+</head>
+
+<body>
+  <!-- top-bar -->
+  <div class="w-100 p-3 top-bar d-none d-md-flex justify-content-between">
+    <h1 class="logo-title">
+      <span class="title-orange">3</span><span class="text-white">Impact</span><span class="text-green">ome</span>
+    </h1>
+
+    <div class="">
+      <div class="d-flex gap-2">
+        <div class="socials align-self-end">
+          <a href="https://www.instagram.com/3impactom?igsh=dXExdXZrNGpjbGo5"><i class="fa-brands fa-instagram"
+              aria-label="Instagram"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin-in" aria-label="LinkedIn"></i></a>
+        </div>
+        <div class="search">
+          <input class="search-input" type="text">
+          <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+        <div class="d-flex">
+          <select name="lang" id="lang">
+            <option value="en" data-i18n="language.english">English</option>
+            <option value="kn" data-i18n="language.kannada">Kannada</option>
+            <option value="hi" data-i18n="language.hindi">Hindi</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- mobile-nav-bar -->
+  <nav class="d-md-none navbar navbar-expand-lg navbar-dark  ">
+    <div class="container-fluid w-100 d-flex justify-content-between align-items-center">
+      <h1 class="logo-title">
+        <span class="title-orange">3</span><span class="text-white">Impact</span><span class="text-green">ome</span>
+      </h1>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+          <li class="nav-item">
+            <a class="nav-link " href="index.html"><span class="text-orange"
+                data-i18n="navigation.initiative.label1">I</span><span
+                data-i18n="navigation.initiative.label2">nn</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="./Innovation.html"><span class="text-orange"
+                data-i18n="navigation.innovation.label1">I</span><span
+                data-i18n="navigation.innovation.label2">nnovation</span></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" id="about-us" data-bs-toggle="dropdown" role="button" href="#"><span
+                data-i18n="navigation.intro.label1">I</span><span data-i18n="navigation.intro.label2">tro</span></a>
+            <ul class="dropdown-menu" aria-labelledby="about-us">
+              <li class="dropdown-item"><a href="NTD.html" data-i18n="navigation.dropdown.ntd">Neglected Tropical
+                  Diseases (NTD)</a></li>
+              <li class="dropdown-item"><a href="Founder-info.html" data-i18n="navigation.dropdown.founder">About us</a>
+              </li>
+              <li class="dropdown-item"><a href="contact.html" data-i18n="navigation.dropdown.contact">Connect</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Impact.html"><span data-i18n="navigation.impact.label1">I</span><span
+                data-i18n="navigation.impact.label2">mpact</span></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./invest.html"><span data-i18n="navigation.donate.label1">I</span><span
+                data-i18n="navigation.donate.label2">nvest</span></a>
+          </li>
+        </ul>
+
+        <form class="d-flex flex-row-reverse gap-2">
+          <div class="socials align-self-end">
+            <a href="https://www.instagram.com/3impactom?igsh=dXExdXZrNGpjbGo5"><i class="fa-brands fa-instagram"
+                aria-label="Instagram"></i></a>
+            <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin-in" aria-label="LinkedIn"></i></a>
+          </div>
+          <div class="d-flex">
+            <select name="lang" id="lang">
+              <option value="en" data-i18n="language.english">English</option>
+              <option value="kn" data-i18n="language.kannada">Kannada</option>
+              <option value="hi" data-i18n="language.hindi">Hindi</option>
+            </select>
+          </div>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- sub nav bar -->
+  <div class="sub-navbar d-none d-md-block">
+    <div class="nav-bar w-100 d-flex justify-content-center align-items-center">
+      <li class="nav-item d-flex">
+        <a class="nav-link active" href="index.html"><span class="text-orange"
+            data-i18n="navigation.initiative.label1">I</span><span
+            data-i18n="navigation.initiative.label2">nn</span></a>
+      </li>
+      <li class="nav-item d-flex">
+        <a class="nav-link" href="./Innovation.html"><span class="text-orange"
+            data-i18n="navigation.innovation.label1">I</span><span
+            data-i18n="navigation.innovation.label2">nnovation</span></a>
+      </li>
+      <li class="nav-item d-flex dropdown">
+        <a class="nav-link dropdown-toggle" id="about-us" data-bs-toggle="dropdown" role="button" href="#"><span
+            data-i18n="navigation.intro.label1">I</span><span data-i18n="navigation.intro.label2">ntro</span></a>
+        <ul class="dropdown-menu" aria-labelledby="about-us">
+          <li class="dropdown-item"><a href="NTD.html" data-i18n="navigation.dropdown.ntd">Neglected Tropical Diseases
+              (NTD)</a></li>
+          <li class="dropdown-item"><a href="Founder-info.html" data-i18n="navigation.dropdown.founder">About us</a>
+          </li>
+          <li class="dropdown-item"><a href="contact.html" data-i18n="navigation.dropdown.contact">Connect</a></li>
+        </ul>
+      </li>
+      <li class="nav-item d-flex">
+        <a class="nav-link" href="./Impact.html"><span data-i18n="navigation.impact.label1">I</span><span
+            data-i18n="navigation.impact.label2">mpact</span></a>
+      </li>
+      <li class="nav-item d-flex">
+        <a class="nav-link" href="./invest.html"><span data-i18n="navigation.donate.label1">I</span><span
+            data-i18n="navigation.donate.label2">nvest</span></a>
+      </li>
+    </div>
+  </div>
+  <section class="my-2">
+    <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="2"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="3"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="4"></button>
+        <button type="button" data-bs-target="#heroSlider" data-bs-slide-to="5"></button>
+      </div>
+
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="hero-slide carousel-item background-tri py-5 active">
+          <!-- Empty background slide or image-based -->
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item item-1 py-5">
+          <h1 class="text-white text-center hero-title" data-i18n="carousel.slides.1">Born in India to the world</h1>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item item-2 py-5">
+          <h1 class="text-white text-center hero-title" data-i18n="carousel.slides.2">
+            India’s Silent Revolution: Beating the Neglected Tropical disease
+          </h1>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item item-3 py-5">
+          <h1 class="text-white text-center hero-title" data-i18n="carousel.slides.3">
+            On World NTD Day 2025, India Gate shimmered in vibrant hues—not just to dazzle, but to declare: India is
+            rising against Neglected Tropical Diseases
+          </h1>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="carousel-item item-2 py-5">
+          <h1 class="text-white text-center hero-title" data-i18n="carousel.slides.4">
+            NTDs may be neglected, but India refuses to ignore them. This is not just a health mission—it’s a human
+            mission
+          </h1>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="carousel-item item-2 py-5">
+          <h1 class="text-white text-center hero-title" data-i18n="carousel.slides.5">
+            From Panchayats to Parliament, from scientists to schoolchildren—India is proving that when a nation unites,
+            even the most neglected diseases can be defeated.
+          </h1>
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroSlider" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+          <span class="visually-hidden" data-i18n="carousel.previous">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroSlider" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+          <span class="visually-hidden" data-i18n="carousel.next">Next</span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+  <!-- 
+<section class="py-4 bg-light" id="what-are-ntds">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Side: Text Content -->
+  <!-- <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right">
+        <h2 class="heading mb-3" data-i18n="ntdIntro.heading">
+          <strong>What Are NTDs?</strong>
+        </h2>
+
+        <p class="lead" data-i18n="ntdIntro.lead.text">
+          NTDs are a group of <strong data-i18n="ntdIntro.lead.strong1">20+ infectious diseases</strong> like leprosy, lymphatic filariasis (LF), kala-azar, and rabies.
+        </p>
+
+        <p data-i18n="ntdIntro.description.text">
+          They thrive in conditions of <strong data-i18n="ntdIntro.description.strong1">poverty</strong>, and often lead to 
+          <strong data-i18n="ntdIntro.description.strong2">chronic illness, disability, and social stigma</strong>.
+          Despite their impact, these diseases have remained overlooked for decades.
+        </p>
+      </div> -->
+
+  <!-- Right Side: Image or Illustration -->
+  <!-- <div class="col-md-6 text-center" data-aos="fade-left">
+        <img src="./assets/hero/NTd/image.png" alt="NTDs Illustration" class="img-fluid rounded shadow" height="100">
+      <div class="col-lg-6 intro-action">
+    <div class="p-4 p-md-5">
+        <h3 class="section-title">Become a Catalyst for Change</h3>
+        <p>This isn't a coding marathon. It's a human-centered challenge to understand and solve real-world awareness gaps for Neglected Tropical Diseases.</p>
+        
+        <div id="countdown" class="my-4">
+            <div class="timer-box">
+                <span id="days">0</span>
+                <span>Days</span>
+            </div>
+            <div class="timer-box">
+                <span id="hours">0</span>
+                <span>Hours</span>
+            </div>
+            <div class="timer-box">
+                <span id="minutes">0</span>
+                <span>Mins</span>
+            </div>
+            <div class="timer-box">
+                <span id="seconds">0</span>
+                <span>Secs</span>
+            </div>
+        </div>
+
+        <a href="[INSERT YOUR GOOGLE FORM LINK HERE]" target="_blank" class="btn btn-primary btn-lg w-100">Register Now & Make an Impact</a>
+    </div>
+</div>
+      </div>
+
+    </div>
+  </div> -->
+  <!-- </section> -->
+  <section class="py-5" id="what-are-ntds">
+    <div class="container">
+        <div class="row g-0 " style="border-radius: 0.5rem; overflow: hidden;">
+
+            <div class="col-lg-6 p-4 p-md-5" data-aos="fade-right">
+                <h2 class="section-title mb-3" data-i18n="whatAreNtdsSection.title">
+                    <strong>What Are NTDs?</strong>
+                </h2>
+                <p class="lead" data-i18n="whatAreNtdsSection.lead">
+                    NTDs are a group of <strong>20+ infectious diseases</strong> like leprosy, lymphatic filariasis (LF),
+                    kala-azar, and rabies.
+                </p>
+                <p data-i18n="whatAreNtdsSection.description">
+                    They thrive in conditions of <strong>poverty</strong> and often lead to
+                    <strong>chronic illness, disability, and social stigma</strong>.
+                    Despite their impact, these diseases have remained overlooked for decades.
+                </p>
+                <a href="https://www.who.int/teams/control-of-neglected-tropical-diseases" target="_blank"
+                    class="btn btn-outline-dark mt-3" data-i18n="whatAreNtdsSection.whoButton">Learn More from WHO →</a>
+            </div>
+
+            <div class="col-lg-6 intro-action p-4 p-md-5" data-aos="fade-left">
+                <h3 class="section-title" data-i18n="whatAreNtdsSection.hackathonTitle">The Hackathon Challenge</h3>
+                <p data-i18n="whatAreNtdsSection.hackathonDescription">Your mission is to transform empathy into action through three simple steps:</p>
+
+                <ul class="list-unstyled my-3">
+                    <li class="mb-2" data-i18n="whatAreNtdsSection.steps.talk"><strong>1. Talk:</strong> Have real conversations with people in a specific community.</li>
+                    <li class="mb-2" data-i18n="whatAreNtdsSection.steps.understand"><strong>2. Understand:</strong> Gather insights on their awareness of NTDs.</li>
+                    <li data-i18n="whatAreNtdsSection.steps.solve"><strong>3. Solve:</strong> Propose creative solutions tailored to that group.</li>
+                </ul>
+
+                <div id="countdown" class="my-4">
+                    <div class="timer-box">
+                        <span id="days">47</span>
+                        <span data-i18n="whatAreNtdsSection.countdown.days">Days</span>
+                    </div>
+                    <div class="timer-box">
+                        <span id="hours">20</span>
+                        <span data-i18n="whatAreNtdsSection.countdown.hours">Hours</span>
+                    </div>
+                    <div class="timer-box">
+                        <span id="minutes">3</span>
+                        <span data-i18n="whatAreNtdsSection.countdown.minutes">Mins</span>
+                    </div>
+                    <div class="timer-box">
+                        <span id="seconds">39</span>
+                        <span data-i18n="whatAreNtdsSection.countdown.seconds">Secs</span>
+                    </div>
+                </div>
+
+                <a href="./Event.html" id="learn-more" class="btn btn-success btn-lg w-100" data-i18n="whatAreNtdsSection.registerButton">Register Now & Make an Impact</a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+  <section class="py-5 bg-white text-center" id="ntd-burden">
+    <div class="container">
+      <h2 class="mb-5 heading" data-i18n="ntdBurden.title"><strong>India’s Burden</strong></h2>
+
+      <div class="row justify-content-center g-4">
+
+        <!-- Circle 1 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="circle-counter text-center title">
+            <div class="counter" data-target="11">0</div>
+            <div class="circle-label text-dark" data-i18n="ntdBurden.label1">Major NTDs</div>
+          </div>
+        </div>
+
+        <!-- Circle 2 -->
+        <div class="col-md-4 col-sm-6">
+          <div class="circle-counter title">
+            <div class="counter" data-target="550">0</div>
+            <div class="circle-label text-dark" data-i18n="ntdBurden.label2">Million+ Needed Intervention</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- India’s Breakthroughs -->
+  <section class="py-5 bg-light text-center" id="ntd-breakthroughs">
+    <div class="container">
+      <h2 class="mb-5 heading" data-i18n="ntdBreak.heading"><strong>India’s Breakthroughs</strong></h2>
+
+      <div class="row justify-content-center g-4">
+
+        <div class="col-md-4 col-sm-6">
+          <div class="circle-counter title">
+            <div class="counter" data-target="3">0</div>
+            <div class="circle-label text-dark" data-i18n="ntdBreak.label1">
+              Diseases Eliminated<br>(Trachoma, Guinea Worm, Yaws)
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+          <div class="circle-counter title">
+            <div class="counter" data-target="95">0</div>
+            <div class="circle-label text-dark" data-i18n="ntdBreak.label2">
+              % Kala-azar<br>Case Reduction
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6">
+          <div class="circle-counter text-center title">
+            <div class="counter" data-target="138">0</div>
+            <div class="circle-label text-dark" data-i18n="ntdBreak.label3">
+              Districts Interrupting LF<br>via MDA
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-light text-center" id="vaccine-innovation">
+    <div class="container">
+      <h2 class="mb-5 heading">
+        <strong data-i18n="vaccine.headingStrong">Why Vaccine Innovation Matters</strong>
+      </h2>
+
+      <p class="lead mb-5" data-i18n="vaccine.subtext">
+        India is not just treating diseases—it’s <strong data-i18n="vaccine.subtextStrong">preventing</strong> them.
+      </p>
+
+      <div class="row justify-content-center g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+          <div class="p-4 bg-white rounded shadow-sm h-100 text-start d-flex align-items-center">
+            <div class="fs-1 me-3"></div>
+            <div>
+              <div class="h3 mb-0 title counter" data-target="60">0</div>
+              <div class="fw-bold" data-i18n="vaccine.label1">of World's Vaccines Made in India</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+          <div class="p-4 bg-white rounded shadow-sm h-100 text-start d-flex align-items-center">
+            <div class="fs-1 me-3"></div>
+            <div>
+              <div class="h3 mb-0 title counter" data-target="242">0</div>
+              <div class="fw-bold" data-i18n="vaccine.label2">Million Doses Supplied to 101 Countries</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+          <div class="p-4 bg-white rounded shadow-sm h-100 text-start d-flex align-items-center">
+            <div class="fs-1 me-3"></div>
+            <div>
+              <div class="h3 mb-0 title counter" data-target="21940">0</div>
+              <div class="fw-bold" data-i18n="vaccine.label3">₹ Crore Incentive for Vaccine R&D</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="py-5 bg-white text-center" id="ntd-impact">
+    <div class="container">
+      <h2 class="mb-5 text-primary">
+        <strong class="heading" data-i18n="impact.headingStrong">The Impact</strong>
+      </h2>
+
+      <div class="row g-4 justify-content-center">
+
+        <!-- ROI -->
+        <div class="col-md-4 col-sm-6">
+          <div class="p-4 rounded-4 shadow-sm h-100 bg-light">
+            <div class="display-6 fw-bold title counter" data-target="25">0</div>
+            <p class="mb-0 text-muted" data-i18n="impact.roi">₹ return for every ₹1 spent on prevention</p>
+          </div>
+        </div>
+
+        <!-- Global Savings -->
+        <div class="col-md-4 col-sm-6">
+          <div class="p-4 rounded-4 shadow-sm h-100 bg-light">
+            <div class="h2 fw-bold title" data-i18n="impact.savings.amount">$342 Billion</div>
+            <p class="mb-0 text-muted" data-i18n="impact.savings.text">Could be saved globally by 2030</p>
+          </div>
+        </div>
+
+        <!-- Human Message -->
+        <div class="col-md-12 mt-4">
+          <div class="p-4 rounded-4 bg-body border text-center">
+            <blockquote class="blockquote mb-0">
+              <p class="fs-5" data-i18n="impact.message">
+                “It’s not just about health—it’s about <strong data-i18n='impact.message.strong1'>dignity</strong>,
+                <strong data-i18n='impact.message.strong2'>equity</strong>, and
+                <strong data-i18n='impact.message.strong3'>economic freedom</strong>.”
+              </p>
+            </blockquote>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <footer class=" text-muted py-4 bg-dark">
+    <section class="container">
+      <div class="row">
+        <div class="col-md-5">
+          <h3>Registered office:</h3>
+          <p class="col-md-10">Plot No. 20A, KIADB Industrial Area,
+            Veerapura, Doddaballapur,
+            Bangalore - 561203, Karnataka, India
+            <br>
+            <span>Email: </span><a href="mailto:contact@3impactome.org" class="text-muted">contact@3impactome.org</a>
+            <br>
+            <strong>&copy; by 3ImpactOme 2025</strong>
+          </p>
+        </div>
+        <div class="col-md-7 d-flex flex-column justify-content-between">
+          <div class="nav-bar w-100 d-flex justify-content-center align-items-center">
+            <li class="nav-item d-flex">
+              <a class="nav-link active" href="index.html"><span class="text-orange"
+                  data-i18n="navigation.initiative.label1">I</span><span
+                  data-i18n="navigation.initiative.label2">nn</span></a>
+            </li>
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="./Innovation.html"><span class="text-orange"
+                  data-i18n="navigation.innovation.label1">I</span><span
+                  data-i18n="navigation.innovation.label2">nnovation</span></a>
+            </li>
+            <li class="nav-item d-flex dropdown">
+              <a class="nav-link dropdown-toggle" id="about-us" data-bs-toggle="dropdown" role="button" href="#"><span
+                  data-i18n="navigation.intro.label1">I</span><span data-i18n="navigation.intro.label2">tro</span></a>
+              <ul class="dropdown-menu" aria-labelledby="about-us">
+                <li class="dropdown-item"><a href="NTD.html" data-i18n="navigation.dropdown.ntd">Neglected Tropical
+                    Diseases (NTD)</a></li>
+                <li class="dropdown-item"><a href="Founder-info.html" data-i18n="navigation.dropdown.founder">About
+                    us</a></li>
+                <li class="dropdown-item"><a href="contact.html" data-i18n="navigation.dropdown.contact">Connect</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="./Impact.html"><span data-i18n="navigation.impact.label1">I</span><span
+                  data-i18n="navigation.impact.label2">mpact</span></a>
+            </li>
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="./invest.html"><span data-i18n="navigation.donate.label1">I</span><span
+                  data-i18n="navigation.donate.label2">nvest</span></a>
+            </li>
+
+          </div>
+          <div class="socials align-self-end">
+            <a href="https://www.instagram.com/3impactom?igsh=dXExdXZrNGpjbGo5"><i class="fa-brands fa-instagram"
+                aria-label="Instagram"></i></a>
+            <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin-in" aria-label="LinkedIn"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </footer>
+
+  <!-- Counter Animation Script -->
+  <script>
+
+
+    const counters = document.querySelectorAll('.counter');
+
+    counters.forEach(counter => {
+      const update = () => {
+        const target = +counter.getAttribute('data-target');
+        const current = +counter.innerText;
+
+        const increment = target / 100;
+
+        if (current < target) {
+          counter.innerText = Math.ceil(current + increment);
+          setTimeout(update, 20);
+        } else {
+          counter.innerText = target;
+        }
+      };
+      update();
+    });
+  </script>
+  <script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+  <script src="./js/script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+    integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+    integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
