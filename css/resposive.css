@@ -1,0 +1,10 @@
+@media (min-width:800px){
+    .carousel{
+    height:80vh !important;
+}
+}
+@media  (max-width:768px) {
+    .carousel{
+        height:auto !important;
+    }
+}

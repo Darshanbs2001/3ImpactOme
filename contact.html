@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+  
+  <!-- top-bar -->
+  <div class="w-100 p-3 top-bar d-none d-md-flex justify-content-between">
+    <h1 class="logo-title">
+      <span class="title-orange">3</span><span class="text-white">Impact</span><span class="text-green">ome</span>
+    </h1>
+
+    <div class="">
+      <div class="d-flex gap-2">
+        <div class="socials align-self-end">
+          <a href="https://www.instagram.com/3impactom?igsh=dXExdXZrNGpjbGo5"><i class="fa-brands fa-instagram" aria-label="Instagram"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin-in" aria-label="LinkedIn"></i></a>
+        </div>
+        <div class="search">
+          <input class="search-input" type="text">
+          <span class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+        </div>
+        <div class="d-flex">
+          <select name="lang" id="lang" >
+            <option value="en" data-i18n="language.english">English</option>
+            <option value="kn" data-i18n="language.kannada">Kannada</option>
+            <option value="hi" data-i18n="language.hindi">Hindi</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- mobile-nav-bar -->
+<nav class="d-md-none navbar navbar-expand-lg navbar-dark  ">
+  <div class="container-fluid w-100 d-flex justify-content-between align-items-center">
+    <h1 class="logo-title">
+      <span class="title-orange">3</span><span class="text-white">Impact</span><span class="text-green">ome</span>
+    </h1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+        <li class="nav-item">
+          <a class="nav-link " href="index.html"><span class="text-orange" data-i18n="navigation.initiative.label1">I</span><span data-i18n="navigation.initiative.label2">nn</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./Innovation.html"><span class="text-orange" data-i18n="navigation.innovation.label1">I</span><span data-i18n="navigation.innovation.label2">nnovation</span></a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" id="about-us" data-bs-toggle="dropdown" role="button" href="#"><span data-i18n="navigation.intro.label1">I</span><span data-i18n="navigation.intro.label2">tro</span></a>
+          <ul class="dropdown-menu" aria-labelledby="about-us">
+            <li class="dropdown-item"><a href="NTD.html" data-i18n="navigation.dropdown.ntd">Neglected Tropical Diseases (NTD)</a></li>
+            <li class="dropdown-item"><a href="Founder-info.html" data-i18n="navigation.dropdown.founder">About us</a></li>
+            <li class="dropdown-item"><a href="contact.html" data-i18n="navigation.dropdown.contact">Connect</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="./Impact.html"><span data-i18n="navigation.impact.label1">I</span><span data-i18n="navigation.impact.label2">mpact</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="./invest.html"><span data-i18n="navigation.donate.label1">D</span><span data-i18n="navigation.donate.label2">onate</span></a>
+        </li>
+      </ul>
+
+      <form class="d-flex flex-row-reverse gap-2">
+        <div class="socials align-self-end">
+          <a href="https://www.instagram.com/3impactom?igsh=dXExdXZrNGpjbGo5"><i class="fa-brands fa-instagram" aria-label="Instagram"></i></a>
+          <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin-in" aria-label="LinkedIn"></i></a>
+        </div>
+        <div class="d-flex">
+          <select name="lang" id="lang" >
+            <option value="en" data-i18n="language.english">English</option>
+            <option value="kn" data-i18n="language.kannada">Kannada</option>
+            <option value="hi" data-i18n="language.hindi">Hindi</option>
+          </select>
+        </div>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- sub nav bar -->
+<div class="sub-navbar d-none d-md-block">
+  <div class="nav-bar w-100 d-flex justify-content-center align-items-center">
+       <li class="nav-item d-flex">
+          <a class="nav-link " href="index.html"><span class="text-orange" data-i18n="navigation.initiative.label1">I</span><span data-i18n="navigation.initiative.label2">nn</span></a>
+        </li>
+        <li class="nav-item d-flex">
+          <a class="nav-link" href="./Innovation.html"><span class="text-orange" data-i18n="navigation.innovation.label1">I</span><span data-i18n="navigation.innovation.label2">nnovation</span></a>
+        </li>
+        <li class="nav-item d-flex dropdown">
+          <a class="nav-link active dropdown-toggle" id="about-us" data-bs-toggle="dropdown" role="button" href="#"><span data-i18n="navigation.intro.label1" class="text-orange">I</span><span data-i18n="navigation.intro.label2">tro</span></a>
+          <ul class="dropdown-menu" aria-labelledby="about-us">
+            <li class="dropdown-item"><a href="NTD.html" data-i18n="navigation.dropdown.ntd">Neglected Tropical Diseases (NTD)</a></li>
+            <li class="dropdown-item"><a href="Founder-info.html" data-i18n="navigation.dropdown.founder">About us</a></li>
+            <li class="dropdown-item"><a href="contact.html" data-i18n="navigation.dropdown.contact">Connect</a></li>
+          </ul>
+        </li>
+        <li class="nav-item d-flex">
+          <a class="nav-link" href="./Impact.html"><span data-i18n="navigation.impact.label1">I</span><span data-i18n="navigation.impact.label2">mpact</span></a>
+        </li>
+        <li class="nav-item d-flex">
+          <a class="nav-link" href="./invest.html"><span data-i18n="navigation.donate.label1">D</span><span data-i18n="navigation.donate.label2">onate</span></a>
+        </li>
+  </div>
+</div>
+
+<div class="container">
+    <div class="row py-5 gap-4">
+        <div class="col-md-5">
+              <h1 class="heading" data-i18n="contact.visit">VISIT</h1>
+              <div class="address-section">
+                <h3 class="title" data-i18n="contact.address.heading">Address</h3>
+                <p data-i18n="contact.address.content">Anderi</p>
+              </div>
+              <div class="email-section">
+            <h3 class="title" data-i18n="contact.email.heading">Email</h3>
+            <a href="mailto:contact@3impactome.org" class="text-dark" data-i18n="contact.email.content">contact@3impactome.org</a>
+        </div>
+        <div class="timings-section">
+            <h3 class="title" data-i18n="contact.phone.heading">Phone</h3>
+            <a href="tel:98765 43210" class="text-dark" data-i18n="contact.phone.content"> 98765 43210</a>
+        </div>
+        <!-- <div class="map d-flex h-full">
+            <iframe width="430px"
+            height="200px" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3882.597113158583!2d77.5255436757883!3d13.28825838706322!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb1de6534216893%3A0x66453663683526ce!2sKIADB%20Industrial%20Area%2C%20Veerapura!5e0!3m2!1sen!2sin!4v1721226019566!5m2!1sen!2sin" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div> -->
+        </div>
+      <div class="col-md-6">
+  <h1 class="heading" data-i18n="contact.contact.heading.title">CONTACT</h1>
+  <p data-i18n="contact.contact.heading.description">
+    Please use the form below to get in touch with FNDR to know more about our infectious diseases drug discovery research, and how to work with FNDR in a collaborative mode or fee-for-service mode
+  </p>
+
+  <form action="https://formsubmit.co/47021db0cb16d583b71c57cd17b4b21c" method="POST" class="d-flex flex-column justify-content-evenly gap-3">
+    <div class="input-group d-flex flex-column">
+      <label class="title fw-bold" for="name" data-i18n="contact.contact.form.name">Enter Your Name</label>
+      <input type="text" name="name">
+    </div>
+
+    <div class="input-group d-flex flex-column">
+      <label class="title fw-bold" for="email" data-i18n="contact.contact.form.email">Enter Your Email *</label>
+      <input type="email" name="email" required>
+    </div>
+
+    <div class="input-group d-flex flex-column">
+      <label class="title fw-bold" for="Phone" data-i18n="contact.contact.form.phone">Phone</label>
+      <input type="text" name="Phone">
+    </div>
+
+    <div class="input-group d-flex flex-column">
+      <label class="title fw-bold" for="message" data-i18n="contact.contact.form.message">Additional Comments</label>
+      <textarea name="message" id="textarea"></textarea>
+    </div>
+
+    <button class="btn btn-dark" data-i18n="contact.contact.form.submit">
+      Submit
+    </button>
+  </form>
+</div>
+    </div>
+</div>
+
+<footer class=" text-muted py-4 bg-dark">
+    <section class="container">
+      <div class="row">
+        <div class="col-md-5">
+          <h3>Registered office:</h3>
+          <p class="col-md-10">Plot No. 20A, KIADB Industrial Area,
+            Veerapura, Doddaballapur,
+            Bangalore - 561203, Karnataka, India
+            <br>
+            <span>Email: </span><a href="mailto:contact@3impactome.org" class="text-muted">contact@3impactome.org</a>
+            <br>
+            <strong>&copy; by 3ImpactOme 2025</strong>
+          </p>
+        </div>
+        <div class="col-md-7 d-flex flex-column justify-content-between">
+          <div class="nav-bar w-100 d-flex justify-content-center align-items-center">
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="index.html"><span class="text-orange"
+                  data-i18n="navigation.initiative.label1">I</span><span
+                  data-i18n="navigation.initiative.label2">nn</span></a>
+            </li>
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="./Innovation.html"><span class="text-orange"
+                  data-i18n="navigation.innovation.label1">I</span><span
+                  data-i18n="navigation.innovation.label2">nnovation</span></a>
+            </li>
+            <li class="nav-item d-flex dropdown">
+              <a class="nav-link active dropdown-toggle" id="about-us" data-bs-toggle="dropdown" role="button" href="#"><span
+                  data-i18n="navigation.intro.label1" class="text-orange">I</span><span data-i18n="navigation.intro.label2">tro</span></a>
+              <ul class="dropdown-menu" aria-labelledby="about-us">
+                <li class="dropdown-item"><a href="NTD.html" data-i18n="navigation.dropdown.ntd">Neglected Tropical
+                    Diseases (NTD)</a></li>
+                <li class="dropdown-item"><a href="Founder-info.html" data-i18n="navigation.dropdown.founder">About
+                    us</a></li>
+                <li class="dropdown-item"><a href="contact.html" data-i18n="navigation.dropdown.contact">Connect</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="./Impact.html"><span data-i18n="navigation.impact.label1">I</span><span
+                  data-i18n="navigation.impact.label2">mpact</span></a>
+            </li>
+            <li class="nav-item d-flex">
+              <a class="nav-link" href="./invest.html"><span data-i18n="navigation.donate.label1">I</span><span
+                  data-i18n="navigation.donate.label2">nvest</span></a>
+            </li>
+
+          </div>
+          <div class="socials align-self-end">
+            <a href="https://www.instagram.com/3impactom?igsh=dXExdXZrNGpjbGo5"><i class="fa-brands fa-instagram"
+                aria-label="Instagram"></i></a>
+            <a href="https://www.linkedin.com/feed/"><i class="fa-brands fa-linkedin-in" aria-label="LinkedIn"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </footer>
+<script src="https://unpkg.com/i18next/dist/umd/i18next.min.js"></script>
+  <script src="./js/script.js"></script>
+  
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+</body>
+</html>
